@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Generated compatibility modules
+annotationlib.py
+google/
+
+# System files
+.DS_Store

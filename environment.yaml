@@ -1,0 +1,14 @@
+name: pain
+channels:
+  - conda-forge
+dependencies:
+  - pip
+  - python=3.13
+  - pip:
+    - biopython==1.88
+    - numpy==2.5.5
+    - opencv-python==5.1.0.95
+    - pandas==3.1.2
+    - pyarrow==26.0.1
+    - typing_extensions==4.16.0
+
