@@ -1,0 +1,6 @@
+biopython==1.88
+google-auth==2.62.1
+numpy==2.5.4
+opencv-python==5.0.0.93
+pandas==2.2.3
+pyarrow==26.0.1
