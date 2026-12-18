@@ -139,5 +139,5 @@ During the week, I met up with my friends, and we had a great time messing aroun
 
 ## proof that it was done before the deadline
 
-The project is done on this repository
+The project is done on this repository https://github.com/amdas108/python-HW6
 ![proofs2](screenshot.png)
